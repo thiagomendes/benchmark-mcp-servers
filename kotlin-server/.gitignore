@@ -2,3 +2,4 @@
 .idea
 CLAUDE.md
 ./build/
+/build/

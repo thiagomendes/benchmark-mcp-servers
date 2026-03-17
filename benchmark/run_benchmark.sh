@@ -8,13 +8,17 @@ TIMESTAMP=$(date +%Y%m%d_%H%M%S)
 RESULTS_DIR="$SCRIPT_DIR/results/$TIMESTAMP"
 
 # Servers to benchmark (name:container:port)
-declare -A SERVERS=(
-    [python]="mcp-python-server:8082"
-    [go]="mcp-go-server:8081"
-    [nodejs]="mcp-nodejs-server:8083"
-    [java]="mcp-java-server:8080"
-)
-ALL_SERVICES="python-server go-server nodejs-server java-server"
+get_server_config() {
+    case "$1" in
+        python) echo "mcp-python-server:8082" ;;
+        go)     echo "mcp-go-server:8081" ;;
+        nodejs) echo "mcp-nodejs-server:8083" ;;
+        java)   echo "mcp-java-server:8080" ;;
+        kotlin) echo "mcp-kotlin-server:9080" ;;
+        *)      echo ""; return 1 ;;
+    esac
+}
+ALL_SERVICES="python-server go-server nodejs-server java-server kotlin-server"
 
 # Colors
 GREEN='\033[0;32m'
@@ -96,7 +100,8 @@ start_server() {
 
 benchmark_server() {
     local name=$1
-    local container_port=${SERVERS[$name]}
+    local container_port
+    container_port=$(get_server_config "$name")
     local container="${container_port%%:*}"
     local port="${container_port##*:}"
     local service="${name}-server"
@@ -107,7 +112,7 @@ benchmark_server() {
 
     echo ""
     echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
-    echo "  BENCHMARKING: ${name^^}"
+    echo "  BENCHMARKING: $(echo "$name" | tr '[:lower:]' '[:upper:]')"
     echo "  Container: $container | Port: $port | URL: $url"
     echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 
@@ -144,7 +149,7 @@ benchmark_server() {
     kill "$stats_pid" 2>/dev/null || true
     wait "$stats_pid" 2>/dev/null || true
 
-    ok "Benchmark complete for ${name^^}"
+    ok "Benchmark complete for $(echo "$name" | tr '[:lower:]' '[:upper:]')"
 }
 
 # ─── Main ─────────────────────────────────────────────────────────────
@@ -155,7 +160,7 @@ main() {
     echo "║           MCP SERVERS BENCHMARK SUITE                      ║"
     echo "╠══════════════════════════════════════════════════════════════╣"
     echo "║  VUs: 10 | Duration: 5m | CPU: 1 core | RAM: 1GB          ║"
-    echo "║  Servers: python, go, nodejs, java                         ║"
+    echo "║  Servers: python, go, nodejs, java, kotlin                  ║"
     echo "║  Results: $RESULTS_DIR"
     echo "╚══════════════════════════════════════════════════════════════╝"
     echo ""
@@ -169,7 +174,7 @@ main() {
     ok "mock-api is up"
 
     # Benchmark each server
-    for name in python go nodejs java; do
+    for name in python go nodejs java kotlin; do
         benchmark_server "$name" || warn "Failed to benchmark $name, continuing..."
     done
 

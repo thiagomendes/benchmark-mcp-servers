@@ -1,0 +1,1459 @@
+{
+  "container": "mcp-go-server",
+  "poll_interval_s": 1.0,
+  "sample_count": 160,
+  "samples": [
+    {
+      "timestamp": "2026-03-17T11:28:30.348153+00:00",
+      "cpu_percent": 0.0,
+      "memory_mb": 11.73,
+      "memory_percent": 1.15,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 8809,
+      "net_tx_bytes": 8350
+    },
+    {
+      "timestamp": "2026-03-17T11:28:32.368263+00:00",
+      "cpu_percent": 10.97,
+      "memory_mb": 15.77,
+      "memory_percent": 1.54,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 183705,
+      "net_tx_bytes": 198484
+    },
+    {
+      "timestamp": "2026-03-17T11:28:34.387541+00:00",
+      "cpu_percent": 20.64,
+      "memory_mb": 17.25,
+      "memory_percent": 1.68,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 581965,
+      "net_tx_bytes": 632883
+    },
+    {
+      "timestamp": "2026-03-17T11:28:36.404183+00:00",
+      "cpu_percent": 25.17,
+      "memory_mb": 18.07,
+      "memory_percent": 1.76,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 1209936,
+      "net_tx_bytes": 1318905
+    },
+    {
+      "timestamp": "2026-03-17T11:28:38.415857+00:00",
+      "cpu_percent": 30.62,
+      "memory_mb": 19.19,
+      "memory_percent": 1.87,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 2013315,
+      "net_tx_bytes": 2190905
+    },
+    {
+      "timestamp": "2026-03-17T11:28:40.430014+00:00",
+      "cpu_percent": 36.96,
+      "memory_mb": 18.88,
+      "memory_percent": 1.84,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 3013241,
+      "net_tx_bytes": 3304981
+    },
+    {
+      "timestamp": "2026-03-17T11:28:42.446903+00:00",
+      "cpu_percent": 33.21,
+      "memory_mb": 18.39,
+      "memory_percent": 1.8,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 4348425,
+      "net_tx_bytes": 4766284
+    },
+    {
+      "timestamp": "2026-03-17T11:28:44.463835+00:00",
+      "cpu_percent": 34.74,
+      "memory_mb": 19.09,
+      "memory_percent": 1.86,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 5519095,
+      "net_tx_bytes": 6038879
+    },
+    {
+      "timestamp": "2026-03-17T11:28:46.482644+00:00",
+      "cpu_percent": 31.07,
+      "memory_mb": 19.46,
+      "memory_percent": 1.9,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 6673177,
+      "net_tx_bytes": 7316655
+    },
+    {
+      "timestamp": "2026-03-17T11:28:48.496464+00:00",
+      "cpu_percent": 36.49,
+      "memory_mb": 19.3,
+      "memory_percent": 1.88,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 7982457,
+      "net_tx_bytes": 8751805
+    },
+    {
+      "timestamp": "2026-03-17T11:28:50.505532+00:00",
+      "cpu_percent": 37.1,
+      "memory_mb": 19.62,
+      "memory_percent": 1.92,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 9192853,
+      "net_tx_bytes": 10065829
+    },
+    {
+      "timestamp": "2026-03-17T11:28:52.518846+00:00",
+      "cpu_percent": 34.74,
+      "memory_mb": 19.07,
+      "memory_percent": 1.86,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 10355799,
+      "net_tx_bytes": 11355365
+    },
+    {
+      "timestamp": "2026-03-17T11:28:54.529661+00:00",
+      "cpu_percent": 39.01,
+      "memory_mb": 19.34,
+      "memory_percent": 1.89,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 11578301,
+      "net_tx_bytes": 12697267
+    },
+    {
+      "timestamp": "2026-03-17T11:28:56.542874+00:00",
+      "cpu_percent": 20.09,
+      "memory_mb": 19.2,
+      "memory_percent": 1.87,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 12709442,
+      "net_tx_bytes": 13928248
+    },
+    {
+      "timestamp": "2026-03-17T11:28:58.578964+00:00",
+      "cpu_percent": 36.53,
+      "memory_mb": 19.0,
+      "memory_percent": 1.86,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 13862511,
+      "net_tx_bytes": 15207885
+    },
+    {
+      "timestamp": "2026-03-17T11:29:00.595379+00:00",
+      "cpu_percent": 31.8,
+      "memory_mb": 21.43,
+      "memory_percent": 2.09,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 15090881,
+      "net_tx_bytes": 16557683
+    },
+    {
+      "timestamp": "2026-03-17T11:29:02.610615+00:00",
+      "cpu_percent": 39.96,
+      "memory_mb": 21.27,
+      "memory_percent": 2.08,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 16316317,
+      "net_tx_bytes": 17903951
+    },
+    {
+      "timestamp": "2026-03-17T11:29:04.622231+00:00",
+      "cpu_percent": 30.03,
+      "memory_mb": 21.47,
+      "memory_percent": 2.1,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 17456579,
+      "net_tx_bytes": 19158025
+    },
+    {
+      "timestamp": "2026-03-17T11:29:06.647250+00:00",
+      "cpu_percent": 37.1,
+      "memory_mb": 21.24,
+      "memory_percent": 2.07,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 18599381,
+      "net_tx_bytes": 20412389
+    },
+    {
+      "timestamp": "2026-03-17T11:29:08.664595+00:00",
+      "cpu_percent": 33.9,
+      "memory_mb": 20.98,
+      "memory_percent": 2.05,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 19762430,
+      "net_tx_bytes": 21684204
+    },
+    {
+      "timestamp": "2026-03-17T11:29:10.679769+00:00",
+      "cpu_percent": 39.38,
+      "memory_mb": 21.38,
+      "memory_percent": 2.09,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 20967817,
+      "net_tx_bytes": 23012639
+    },
+    {
+      "timestamp": "2026-03-17T11:29:12.693260+00:00",
+      "cpu_percent": 42.44,
+      "memory_mb": 21.65,
+      "memory_percent": 2.11,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 22183743,
+      "net_tx_bytes": 24338492
+    },
+    {
+      "timestamp": "2026-03-17T11:29:14.711120+00:00",
+      "cpu_percent": 28.09,
+      "memory_mb": 21.42,
+      "memory_percent": 2.09,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 23335857,
+      "net_tx_bytes": 25614053
+    },
+    {
+      "timestamp": "2026-03-17T11:29:16.721469+00:00",
+      "cpu_percent": 37.33,
+      "memory_mb": 20.96,
+      "memory_percent": 2.05,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 24477323,
+      "net_tx_bytes": 26867611
+    },
+    {
+      "timestamp": "2026-03-17T11:29:18.730856+00:00",
+      "cpu_percent": 36.14,
+      "memory_mb": 21.41,
+      "memory_percent": 2.09,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 25678336,
+      "net_tx_bytes": 28172537
+    },
+    {
+      "timestamp": "2026-03-17T11:29:20.752284+00:00",
+      "cpu_percent": 32.46,
+      "memory_mb": 21.3,
+      "memory_percent": 2.08,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 26941255,
+      "net_tx_bytes": 29569798
+    },
+    {
+      "timestamp": "2026-03-17T11:29:22.764487+00:00",
+      "cpu_percent": 39.29,
+      "memory_mb": 21.4,
+      "memory_percent": 2.09,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 28169659,
+      "net_tx_bytes": 30918602
+    },
+    {
+      "timestamp": "2026-03-17T11:29:24.776733+00:00",
+      "cpu_percent": 38.42,
+      "memory_mb": 21.4,
+      "memory_percent": 2.09,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 29325234,
+      "net_tx_bytes": 32168506
+    },
+    {
+      "timestamp": "2026-03-17T11:29:26.792067+00:00",
+      "cpu_percent": 41.47,
+      "memory_mb": 21.76,
+      "memory_percent": 2.13,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 30485313,
+      "net_tx_bytes": 33461128
+    },
+    {
+      "timestamp": "2026-03-17T11:29:28.809116+00:00",
+      "cpu_percent": 33.7,
+      "memory_mb": 21.96,
+      "memory_percent": 2.15,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 31647632,
+      "net_tx_bytes": 34728844
+    },
+    {
+      "timestamp": "2026-03-17T11:29:30.827859+00:00",
+      "cpu_percent": 37.6,
+      "memory_mb": 21.75,
+      "memory_percent": 2.12,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 32854649,
+      "net_tx_bytes": 36060270
+    },
+    {
+      "timestamp": "2026-03-17T11:29:32.838705+00:00",
+      "cpu_percent": 37.09,
+      "memory_mb": 21.37,
+      "memory_percent": 2.09,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 33997607,
+      "net_tx_bytes": 37315402
+    },
+    {
+      "timestamp": "2026-03-17T11:29:34.859332+00:00",
+      "cpu_percent": 32.31,
+      "memory_mb": 20.35,
+      "memory_percent": 1.99,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 35138991,
+      "net_tx_bytes": 38569996
+    },
+    {
+      "timestamp": "2026-03-17T11:29:36.869546+00:00",
+      "cpu_percent": 36.9,
+      "memory_mb": 21.39,
+      "memory_percent": 2.09,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 36321210,
+      "net_tx_bytes": 39857363
+    },
+    {
+      "timestamp": "2026-03-17T11:29:38.888252+00:00",
+      "cpu_percent": 37.7,
+      "memory_mb": 21.38,
+      "memory_percent": 2.09,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 37508193,
+      "net_tx_bytes": 41171898
+    },
+    {
+      "timestamp": "2026-03-17T11:29:40.902621+00:00",
+      "cpu_percent": 35.52,
+      "memory_mb": 21.43,
+      "memory_percent": 2.09,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 38650845,
+      "net_tx_bytes": 42428068
+    },
+    {
+      "timestamp": "2026-03-17T11:29:42.950145+00:00",
+      "cpu_percent": 37.71,
+      "memory_mb": 20.77,
+      "memory_percent": 2.03,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 39879047,
+      "net_tx_bytes": 43775364
+    },
+    {
+      "timestamp": "2026-03-17T11:29:44.974345+00:00",
+      "cpu_percent": 25.59,
+      "memory_mb": 20.11,
+      "memory_percent": 1.96,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 41020593,
+      "net_tx_bytes": 45028984
+    },
+    {
+      "timestamp": "2026-03-17T11:29:46.987819+00:00",
+      "cpu_percent": 36.96,
+      "memory_mb": 20.18,
+      "memory_percent": 1.97,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 42200510,
+      "net_tx_bytes": 46311491
+    },
+    {
+      "timestamp": "2026-03-17T11:29:49.007805+00:00",
+      "cpu_percent": 34.72,
+      "memory_mb": 21.15,
+      "memory_percent": 2.07,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 43387899,
+      "net_tx_bytes": 47629072
+    },
+    {
+      "timestamp": "2026-03-17T11:29:51.030588+00:00",
+      "cpu_percent": 36.81,
+      "memory_mb": 20.56,
+      "memory_percent": 2.01,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 44543587,
+      "net_tx_bytes": 48895350
+    },
+    {
+      "timestamp": "2026-03-17T11:29:53.049978+00:00",
+      "cpu_percent": 40.3,
+      "memory_mb": 21.13,
+      "memory_percent": 2.06,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 45757777,
+      "net_tx_bytes": 50231658
+    },
+    {
+      "timestamp": "2026-03-17T11:29:55.065634+00:00",
+      "cpu_percent": 31.04,
+      "memory_mb": 21.15,
+      "memory_percent": 2.07,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 46844601,
+      "net_tx_bytes": 51414758
+    },
+    {
+      "timestamp": "2026-03-17T11:29:57.090111+00:00",
+      "cpu_percent": 39.18,
+      "memory_mb": 20.71,
+      "memory_percent": 2.02,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 48042811,
+      "net_tx_bytes": 52742362
+    },
+    {
+      "timestamp": "2026-03-17T11:29:59.103720+00:00",
+      "cpu_percent": 35.45,
+      "memory_mb": 20.12,
+      "memory_percent": 1.96,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 49185323,
+      "net_tx_bytes": 53997874
+    },
+    {
+      "timestamp": "2026-03-17T11:30:01.117782+00:00",
+      "cpu_percent": 36.29,
+      "memory_mb": 20.79,
+      "memory_percent": 2.03,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 50389406,
+      "net_tx_bytes": 55307294
+    },
+    {
+      "timestamp": "2026-03-17T11:30:03.142102+00:00",
+      "cpu_percent": 40.67,
+      "memory_mb": 20.73,
+      "memory_percent": 2.02,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 51552447,
+      "net_tx_bytes": 56599936
+    },
+    {
+      "timestamp": "2026-03-17T11:30:05.156349+00:00",
+      "cpu_percent": 36.19,
+      "memory_mb": 20.95,
+      "memory_percent": 2.05,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 52711687,
+      "net_tx_bytes": 57867957
+    },
+    {
+      "timestamp": "2026-03-17T11:30:07.173714+00:00",
+      "cpu_percent": 29.51,
+      "memory_mb": 20.39,
+      "memory_percent": 1.99,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 53850593,
+      "net_tx_bytes": 59126218
+    },
+    {
+      "timestamp": "2026-03-17T11:30:09.187211+00:00",
+      "cpu_percent": 42.36,
+      "memory_mb": 21.29,
+      "memory_percent": 2.08,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 55059243,
+      "net_tx_bytes": 60435732
+    },
+    {
+      "timestamp": "2026-03-17T11:30:11.206988+00:00",
+      "cpu_percent": 39.38,
+      "memory_mb": 21.18,
+      "memory_percent": 2.07,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 56219843,
+      "net_tx_bytes": 61729720
+    },
+    {
+      "timestamp": "2026-03-17T11:30:13.219430+00:00",
+      "cpu_percent": 39.66,
+      "memory_mb": 21.25,
+      "memory_percent": 2.08,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 57444455,
+      "net_tx_bytes": 63074742
+    },
+    {
+      "timestamp": "2026-03-17T11:30:15.230712+00:00",
+      "cpu_percent": 39.78,
+      "memory_mb": 21.0,
+      "memory_percent": 2.05,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 58672189,
+      "net_tx_bytes": 64421221
+    },
+    {
+      "timestamp": "2026-03-17T11:30:17.252313+00:00",
+      "cpu_percent": 37.23,
+      "memory_mb": 21.26,
+      "memory_percent": 2.08,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 59811489,
+      "net_tx_bytes": 65674938
+    },
+    {
+      "timestamp": "2026-03-17T11:30:19.268587+00:00",
+      "cpu_percent": 37.18,
+      "memory_mb": 21.14,
+      "memory_percent": 2.06,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 60970371,
+      "net_tx_bytes": 66948640
+    },
+    {
+      "timestamp": "2026-03-17T11:30:21.282163+00:00",
+      "cpu_percent": 35.46,
+      "memory_mb": 20.78,
+      "memory_percent": 2.03,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 62142174,
+      "net_tx_bytes": 68225425
+    },
+    {
+      "timestamp": "2026-03-17T11:30:23.297597+00:00",
+      "cpu_percent": 39.89,
+      "memory_mb": 21.84,
+      "memory_percent": 2.13,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 63340075,
+      "net_tx_bytes": 69552596
+    },
+    {
+      "timestamp": "2026-03-17T11:30:25.313721+00:00",
+      "cpu_percent": 39.83,
+      "memory_mb": 20.75,
+      "memory_percent": 2.03,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 64482431,
+      "net_tx_bytes": 70807410
+    },
+    {
+      "timestamp": "2026-03-17T11:30:27.325944+00:00",
+      "cpu_percent": 38.06,
+      "memory_mb": 19.51,
+      "memory_percent": 1.91,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 65712203,
+      "net_tx_bytes": 72158262
+    },
+    {
+      "timestamp": "2026-03-17T11:30:29.347972+00:00",
+      "cpu_percent": 35.06,
+      "memory_mb": 20.35,
+      "memory_percent": 1.99,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 66851797,
+      "net_tx_bytes": 73411116
+    },
+    {
+      "timestamp": "2026-03-17T11:30:31.358422+00:00",
+      "cpu_percent": 37.04,
+      "memory_mb": 22.03,
+      "memory_percent": 2.15,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 68081807,
+      "net_tx_bytes": 74765502
+    },
+    {
+      "timestamp": "2026-03-17T11:30:33.375583+00:00",
+      "cpu_percent": 34.0,
+      "memory_mb": 20.84,
+      "memory_percent": 2.04,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 69245945,
+      "net_tx_bytes": 76036851
+    },
+    {
+      "timestamp": "2026-03-17T11:30:35.392326+00:00",
+      "cpu_percent": 39.36,
+      "memory_mb": 21.72,
+      "memory_percent": 2.12,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 70451165,
+      "net_tx_bytes": 77364785
+    },
+    {
+      "timestamp": "2026-03-17T11:30:37.406244+00:00",
+      "cpu_percent": 36.2,
+      "memory_mb": 21.89,
+      "memory_percent": 2.14,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 71609249,
+      "net_tx_bytes": 78639096
+    },
+    {
+      "timestamp": "2026-03-17T11:30:39.423427+00:00",
+      "cpu_percent": 33.51,
+      "memory_mb": 21.47,
+      "memory_percent": 2.1,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 72766627,
+      "net_tx_bytes": 79907549
+    },
+    {
+      "timestamp": "2026-03-17T11:30:41.437066+00:00",
+      "cpu_percent": 35.34,
+      "memory_mb": 21.22,
+      "memory_percent": 2.07,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 73980073,
+      "net_tx_bytes": 81244720
+    },
+    {
+      "timestamp": "2026-03-17T11:30:43.456215+00:00",
+      "cpu_percent": 32.98,
+      "memory_mb": 21.13,
+      "memory_percent": 2.06,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 75121515,
+      "net_tx_bytes": 82498660
+    },
+    {
+      "timestamp": "2026-03-17T11:30:45.477134+00:00",
+      "cpu_percent": 40.97,
+      "memory_mb": 21.03,
+      "memory_percent": 2.05,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 76294955,
+      "net_tx_bytes": 83776450
+    },
+    {
+      "timestamp": "2026-03-17T11:30:47.491217+00:00",
+      "cpu_percent": 38.98,
+      "memory_mb": 21.41,
+      "memory_percent": 2.09,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 77457462,
+      "net_tx_bytes": 85053032
+    },
+    {
+      "timestamp": "2026-03-17T11:30:49.504441+00:00",
+      "cpu_percent": 38.34,
+      "memory_mb": 21.91,
+      "memory_percent": 2.14,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 78636965,
+      "net_tx_bytes": 86357022
+    },
+    {
+      "timestamp": "2026-03-17T11:30:51.523475+00:00",
+      "cpu_percent": 33.9,
+      "memory_mb": 21.14,
+      "memory_percent": 2.06,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 79787523,
+      "net_tx_bytes": 87616989
+    },
+    {
+      "timestamp": "2026-03-17T11:30:53.535370+00:00",
+      "cpu_percent": 35.81,
+      "memory_mb": 21.13,
+      "memory_percent": 2.06,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 80937695,
+      "net_tx_bytes": 88875898
+    },
+    {
+      "timestamp": "2026-03-17T11:30:55.546540+00:00",
+      "cpu_percent": 37.07,
+      "memory_mb": 21.38,
+      "memory_percent": 2.09,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 82103929,
+      "net_tx_bytes": 90149516
+    },
+    {
+      "timestamp": "2026-03-17T11:30:57.569255+00:00",
+      "cpu_percent": 39.29,
+      "memory_mb": 21.76,
+      "memory_percent": 2.12,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 83226983,
+      "net_tx_bytes": 91393920
+    },
+    {
+      "timestamp": "2026-03-17T11:30:59.585914+00:00",
+      "cpu_percent": 37.32,
+      "memory_mb": 21.11,
+      "memory_percent": 2.06,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 84370973,
+      "net_tx_bytes": 92648034
+    },
+    {
+      "timestamp": "2026-03-17T11:31:01.602793+00:00",
+      "cpu_percent": 41.87,
+      "memory_mb": 21.37,
+      "memory_percent": 2.09,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 85585525,
+      "net_tx_bytes": 93966002
+    },
+    {
+      "timestamp": "2026-03-17T11:31:03.617872+00:00",
+      "cpu_percent": 39.8,
+      "memory_mb": 21.62,
+      "memory_percent": 2.11,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 86743219,
+      "net_tx_bytes": 95249888
+    },
+    {
+      "timestamp": "2026-03-17T11:31:05.645471+00:00",
+      "cpu_percent": 35.48,
+      "memory_mb": 21.2,
+      "memory_percent": 2.07,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 87886985,
+      "net_tx_bytes": 96505608
+    },
+    {
+      "timestamp": "2026-03-17T11:31:07.658432+00:00",
+      "cpu_percent": 40.01,
+      "memory_mb": 21.09,
+      "memory_percent": 2.06,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 89094025,
+      "net_tx_bytes": 97813592
+    },
+    {
+      "timestamp": "2026-03-17T11:31:09.683895+00:00",
+      "cpu_percent": 32.31,
+      "memory_mb": 21.83,
+      "memory_percent": 2.13,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 90238941,
+      "net_tx_bytes": 99070354
+    },
+    {
+      "timestamp": "2026-03-17T11:31:11.701832+00:00",
+      "cpu_percent": 36.85,
+      "memory_mb": 21.7,
+      "memory_percent": 2.12,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 91421649,
+      "net_tx_bytes": 100379509
+    },
+    {
+      "timestamp": "2026-03-17T11:31:13.775081+00:00",
+      "cpu_percent": 36.92,
+      "memory_mb": 21.05,
+      "memory_percent": 2.06,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 92674649,
+      "net_tx_bytes": 101748555
+    },
+    {
+      "timestamp": "2026-03-17T11:31:15.794479+00:00",
+      "cpu_percent": 36.89,
+      "memory_mb": 21.02,
+      "memory_percent": 2.05,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 93862905,
+      "net_tx_bytes": 103063130
+    },
+    {
+      "timestamp": "2026-03-17T11:31:17.807114+00:00",
+      "cpu_percent": 37.93,
+      "memory_mb": 21.24,
+      "memory_percent": 2.07,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 95090204,
+      "net_tx_bytes": 104408073
+    },
+    {
+      "timestamp": "2026-03-17T11:31:19.826374+00:00",
+      "cpu_percent": 37.07,
+      "memory_mb": 21.54,
+      "memory_percent": 2.1,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 96234607,
+      "net_tx_bytes": 105664058
+    },
+    {
+      "timestamp": "2026-03-17T11:31:21.839090+00:00",
+      "cpu_percent": 34.6,
+      "memory_mb": 20.71,
+      "memory_percent": 2.02,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 97377722,
+      "net_tx_bytes": 106918804
+    },
+    {
+      "timestamp": "2026-03-17T11:31:23.849855+00:00",
+      "cpu_percent": 23.19,
+      "memory_mb": 21.16,
+      "memory_percent": 2.07,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 98518381,
+      "net_tx_bytes": 108172610
+    },
+    {
+      "timestamp": "2026-03-17T11:31:25.864112+00:00",
+      "cpu_percent": 38.15,
+      "memory_mb": 21.02,
+      "memory_percent": 2.05,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 99746555,
+      "net_tx_bytes": 109512602
+    },
+    {
+      "timestamp": "2026-03-17T11:31:27.877733+00:00",
+      "cpu_percent": 37.66,
+      "memory_mb": 21.07,
+      "memory_percent": 2.06,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 100892655,
+      "net_tx_bytes": 110776976
+    },
+    {
+      "timestamp": "2026-03-17T11:31:29.887371+00:00",
+      "cpu_percent": 37.17,
+      "memory_mb": 21.9,
+      "memory_percent": 2.14,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 102117789,
+      "net_tx_bytes": 112114213
+    },
+    {
+      "timestamp": "2026-03-17T11:31:31.897951+00:00",
+      "cpu_percent": 37.48,
+      "memory_mb": 21.83,
+      "memory_percent": 2.13,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 103266853,
+      "net_tx_bytes": 113383004
+    },
+    {
+      "timestamp": "2026-03-17T11:31:33.915235+00:00",
+      "cpu_percent": 35.87,
+      "memory_mb": 21.55,
+      "memory_percent": 2.1,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 104477853,
+      "net_tx_bytes": 114694276
+    },
+    {
+      "timestamp": "2026-03-17T11:31:35.929573+00:00",
+      "cpu_percent": 34.8,
+      "memory_mb": 21.05,
+      "memory_percent": 2.06,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 105639905,
+      "net_tx_bytes": 115988498
+    },
+    {
+      "timestamp": "2026-03-17T11:31:37.948812+00:00",
+      "cpu_percent": 25.31,
+      "memory_mb": 21.03,
+      "memory_percent": 2.05,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 106784677,
+      "net_tx_bytes": 117247352
+    },
+    {
+      "timestamp": "2026-03-17T11:31:39.959859+00:00",
+      "cpu_percent": 36.06,
+      "memory_mb": 21.09,
+      "memory_percent": 2.06,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 107973944,
+      "net_tx_bytes": 118542990
+    },
+    {
+      "timestamp": "2026-03-17T11:31:41.979015+00:00",
+      "cpu_percent": 38.37,
+      "memory_mb": 21.16,
+      "memory_percent": 2.07,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 109160031,
+      "net_tx_bytes": 119851442
+    },
+    {
+      "timestamp": "2026-03-17T11:31:43.992046+00:00",
+      "cpu_percent": 35.74,
+      "memory_mb": 21.27,
+      "memory_percent": 2.08,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 110383121,
+      "net_tx_bytes": 121186936
+    },
+    {
+      "timestamp": "2026-03-17T11:31:46.009133+00:00",
+      "cpu_percent": 37.73,
+      "memory_mb": 21.5,
+      "memory_percent": 2.1,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 111531305,
+      "net_tx_bytes": 122451764
+    },
+    {
+      "timestamp": "2026-03-17T11:31:48.020955+00:00",
+      "cpu_percent": 36.96,
+      "memory_mb": 21.1,
+      "memory_percent": 2.06,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 112759545,
+      "net_tx_bytes": 123799332
+    },
+    {
+      "timestamp": "2026-03-17T11:31:50.030976+00:00",
+      "cpu_percent": 35.08,
+      "memory_mb": 21.89,
+      "memory_percent": 2.14,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 113933713,
+      "net_tx_bytes": 125078064
+    },
+    {
+      "timestamp": "2026-03-17T11:31:52.046438+00:00",
+      "cpu_percent": 29.64,
+      "memory_mb": 21.68,
+      "memory_percent": 2.12,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 115046145,
+      "net_tx_bytes": 126312446
+    },
+    {
+      "timestamp": "2026-03-17T11:31:54.055802+00:00",
+      "cpu_percent": 34.63,
+      "memory_mb": 21.39,
+      "memory_percent": 2.09,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 116273717,
+      "net_tx_bytes": 127660056
+    },
+    {
+      "timestamp": "2026-03-17T11:31:56.065308+00:00",
+      "cpu_percent": 40.38,
+      "memory_mb": 21.46,
+      "memory_percent": 2.1,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 117502747,
+      "net_tx_bytes": 129009320
+    },
+    {
+      "timestamp": "2026-03-17T11:31:58.088585+00:00",
+      "cpu_percent": 34.43,
+      "memory_mb": 19.49,
+      "memory_percent": 1.9,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 118649752,
+      "net_tx_bytes": 130265890
+    },
+    {
+      "timestamp": "2026-03-17T11:32:00.124578+00:00",
+      "cpu_percent": 35.3,
+      "memory_mb": 21.17,
+      "memory_percent": 2.07,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 119875085,
+      "net_tx_bytes": 131609316
+    },
+    {
+      "timestamp": "2026-03-17T11:32:02.144621+00:00",
+      "cpu_percent": 39.23,
+      "memory_mb": 20.69,
+      "memory_percent": 2.02,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 121106565,
+      "net_tx_bytes": 132959504
+    },
+    {
+      "timestamp": "2026-03-17T11:32:04.159975+00:00",
+      "cpu_percent": 35.8,
+      "memory_mb": 20.92,
+      "memory_percent": 2.04,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 122272972,
+      "net_tx_bytes": 134233357
+    },
+    {
+      "timestamp": "2026-03-17T11:32:06.180396+00:00",
+      "cpu_percent": 32.84,
+      "memory_mb": 21.1,
+      "memory_percent": 2.06,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 123476923,
+      "net_tx_bytes": 135560112
+    },
+    {
+      "timestamp": "2026-03-17T11:32:08.195190+00:00",
+      "cpu_percent": 35.24,
+      "memory_mb": 21.44,
+      "memory_percent": 2.09,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 124642837,
+      "net_tx_bytes": 136832972
+    },
+    {
+      "timestamp": "2026-03-17T11:32:10.217046+00:00",
+      "cpu_percent": 38.16,
+      "memory_mb": 20.9,
+      "memory_percent": 2.04,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 125852369,
+      "net_tx_bytes": 138164586
+    },
+    {
+      "timestamp": "2026-03-17T11:32:12.233372+00:00",
+      "cpu_percent": 36.46,
+      "memory_mb": 21.55,
+      "memory_percent": 2.1,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 127080213,
+      "net_tx_bytes": 139511808
+    },
+    {
+      "timestamp": "2026-03-17T11:32:14.240838+00:00",
+      "cpu_percent": 36.17,
+      "memory_mb": 21.5,
+      "memory_percent": 2.1,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 128311799,
+      "net_tx_bytes": 140863664
+    },
+    {
+      "timestamp": "2026-03-17T11:32:16.260437+00:00",
+      "cpu_percent": 35.51,
+      "memory_mb": 21.37,
+      "memory_percent": 2.09,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 129453191,
+      "net_tx_bytes": 142116580
+    },
+    {
+      "timestamp": "2026-03-17T11:32:18.272901+00:00",
+      "cpu_percent": 35.59,
+      "memory_mb": 20.79,
+      "memory_percent": 2.03,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 130685915,
+      "net_tx_bytes": 143469114
+    },
+    {
+      "timestamp": "2026-03-17T11:32:20.283728+00:00",
+      "cpu_percent": 35.93,
+      "memory_mb": 20.96,
+      "memory_percent": 2.05,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 131914567,
+      "net_tx_bytes": 144817268
+    },
+    {
+      "timestamp": "2026-03-17T11:32:22.290499+00:00",
+      "cpu_percent": 24.68,
+      "memory_mb": 21.18,
+      "memory_percent": 2.07,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 133059529,
+      "net_tx_bytes": 146075670
+    },
+    {
+      "timestamp": "2026-03-17T11:32:24.299609+00:00",
+      "cpu_percent": 36.15,
+      "memory_mb": 21.29,
+      "memory_percent": 2.08,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 134264866,
+      "net_tx_bytes": 147381735
+    },
+    {
+      "timestamp": "2026-03-17T11:32:26.329493+00:00",
+      "cpu_percent": 33.48,
+      "memory_mb": 21.04,
+      "memory_percent": 2.05,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 135430809,
+      "net_tx_bytes": 148678846
+    },
+    {
+      "timestamp": "2026-03-17T11:32:28.350669+00:00",
+      "cpu_percent": 37.8,
+      "memory_mb": 21.21,
+      "memory_percent": 2.07,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 136658569,
+      "net_tx_bytes": 150028218
+    },
+    {
+      "timestamp": "2026-03-17T11:32:30.379634+00:00",
+      "cpu_percent": 32.31,
+      "memory_mb": 21.82,
+      "memory_percent": 2.13,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 137900749,
+      "net_tx_bytes": 151384248
+    },
+    {
+      "timestamp": "2026-03-17T11:32:32.398426+00:00",
+      "cpu_percent": 38.2,
+      "memory_mb": 20.5,
+      "memory_percent": 2.0,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 139119081,
+      "net_tx_bytes": 152726364
+    },
+    {
+      "timestamp": "2026-03-17T11:32:34.418307+00:00",
+      "cpu_percent": 34.55,
+      "memory_mb": 20.86,
+      "memory_percent": 2.04,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 140348443,
+      "net_tx_bytes": 154073448
+    },
+    {
+      "timestamp": "2026-03-17T11:32:36.442410+00:00",
+      "cpu_percent": 33.44,
+      "memory_mb": 20.87,
+      "memory_percent": 2.04,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 141586682,
+      "net_tx_bytes": 155427226
+    },
+    {
+      "timestamp": "2026-03-17T11:32:38.452438+00:00",
+      "cpu_percent": 23.42,
+      "memory_mb": 21.59,
+      "memory_percent": 2.11,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 142739295,
+      "net_tx_bytes": 156692844
+    },
+    {
+      "timestamp": "2026-03-17T11:32:40.458712+00:00",
+      "cpu_percent": 36.31,
+      "memory_mb": 21.79,
+      "memory_percent": 2.13,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 144035373,
+      "net_tx_bytes": 158093472
+    },
+    {
+      "timestamp": "2026-03-17T11:32:42.521920+00:00",
+      "cpu_percent": 38.25,
+      "memory_mb": 18.18,
+      "memory_percent": 1.78,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 145253010,
+      "net_tx_bytes": 159432448
+    },
+    {
+      "timestamp": "2026-03-17T11:32:44.530245+00:00",
+      "cpu_percent": 31.57,
+      "memory_mb": 18.52,
+      "memory_percent": 1.81,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 146515581,
+      "net_tx_bytes": 160829380
+    },
+    {
+      "timestamp": "2026-03-17T11:32:46.534804+00:00",
+      "cpu_percent": 31.22,
+      "memory_mb": 19.58,
+      "memory_percent": 1.91,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 147743267,
+      "net_tx_bytes": 162178166
+    },
+    {
+      "timestamp": "2026-03-17T11:32:48.552943+00:00",
+      "cpu_percent": 36.38,
+      "memory_mb": 19.76,
+      "memory_percent": 1.93,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 148885493,
+      "net_tx_bytes": 163430452
+    },
+    {
+      "timestamp": "2026-03-17T11:32:50.567273+00:00",
+      "cpu_percent": 39.08,
+      "memory_mb": 19.93,
+      "memory_percent": 1.95,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 150113213,
+      "net_tx_bytes": 164777554
+    },
+    {
+      "timestamp": "2026-03-17T11:32:52.574529+00:00",
+      "cpu_percent": 31.0,
+      "memory_mb": 20.05,
+      "memory_percent": 1.96,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 151431705,
+      "net_tx_bytes": 166222890
+    },
+    {
+      "timestamp": "2026-03-17T11:32:54.587307+00:00",
+      "cpu_percent": 28.68,
+      "memory_mb": 20.21,
+      "memory_percent": 1.97,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 152747709,
+      "net_tx_bytes": 167664624
+    },
+    {
+      "timestamp": "2026-03-17T11:32:56.594394+00:00",
+      "cpu_percent": 34.89,
+      "memory_mb": 19.93,
+      "memory_percent": 1.95,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 154064733,
+      "net_tx_bytes": 169109882
+    },
+    {
+      "timestamp": "2026-03-17T11:32:58.604929+00:00",
+      "cpu_percent": 28.3,
+      "memory_mb": 19.74,
+      "memory_percent": 1.93,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 155301824,
+      "net_tx_bytes": 170461560
+    },
+    {
+      "timestamp": "2026-03-17T11:33:00.614022+00:00",
+      "cpu_percent": 26.53,
+      "memory_mb": 19.88,
+      "memory_percent": 1.94,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 156698515,
+      "net_tx_bytes": 171990808
+    },
+    {
+      "timestamp": "2026-03-17T11:33:02.624064+00:00",
+      "cpu_percent": 30.71,
+      "memory_mb": 20.0,
+      "memory_percent": 1.95,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 158015033,
+      "net_tx_bytes": 173432852
+    },
+    {
+      "timestamp": "2026-03-17T11:33:04.630781+00:00",
+      "cpu_percent": 31.77,
+      "memory_mb": 19.84,
+      "memory_percent": 1.94,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 159339639,
+      "net_tx_bytes": 174882235
+    },
+    {
+      "timestamp": "2026-03-17T11:33:06.640543+00:00",
+      "cpu_percent": 29.62,
+      "memory_mb": 19.82,
+      "memory_percent": 1.94,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 160656607,
+      "net_tx_bytes": 176324723
+    },
+    {
+      "timestamp": "2026-03-17T11:33:08.651158+00:00",
+      "cpu_percent": 34.94,
+      "memory_mb": 19.47,
+      "memory_percent": 1.9,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 161971127,
+      "net_tx_bytes": 177759985
+    },
+    {
+      "timestamp": "2026-03-17T11:33:10.660505+00:00",
+      "cpu_percent": 33.36,
+      "memory_mb": 19.42,
+      "memory_percent": 1.9,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 163263762,
+      "net_tx_bytes": 179162922
+    },
+    {
+      "timestamp": "2026-03-17T11:33:12.669591+00:00",
+      "cpu_percent": 33.78,
+      "memory_mb": 19.69,
+      "memory_percent": 1.92,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 164502743,
+      "net_tx_bytes": 180517833
+    },
+    {
+      "timestamp": "2026-03-17T11:33:14.678410+00:00",
+      "cpu_percent": 34.05,
+      "memory_mb": 19.82,
+      "memory_percent": 1.94,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 165752407,
+      "net_tx_bytes": 181909573
+    },
+    {
+      "timestamp": "2026-03-17T11:33:16.689627+00:00",
+      "cpu_percent": 32.21,
+      "memory_mb": 19.72,
+      "memory_percent": 1.93,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 166982235,
+      "net_tx_bytes": 183261599
+    },
+    {
+      "timestamp": "2026-03-17T11:33:18.700565+00:00",
+      "cpu_percent": 37.68,
+      "memory_mb": 19.79,
+      "memory_percent": 1.93,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 168285811,
+      "net_tx_bytes": 184675772
+    },
+    {
+      "timestamp": "2026-03-17T11:33:20.710765+00:00",
+      "cpu_percent": 29.75,
+      "memory_mb": 19.86,
+      "memory_percent": 1.94,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 169531521,
+      "net_tx_bytes": 186058229
+    },
+    {
+      "timestamp": "2026-03-17T11:33:22.723121+00:00",
+      "cpu_percent": 40.07,
+      "memory_mb": 19.25,
+      "memory_percent": 1.88,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 170831777,
+      "net_tx_bytes": 187471427
+    },
+    {
+      "timestamp": "2026-03-17T11:33:24.736684+00:00",
+      "cpu_percent": 34.09,
+      "memory_mb": 19.05,
+      "memory_percent": 1.86,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 172076725,
+      "net_tx_bytes": 188852593
+    },
+    {
+      "timestamp": "2026-03-17T11:33:26.750489+00:00",
+      "cpu_percent": 31.2,
+      "memory_mb": 19.71,
+      "memory_percent": 1.92,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 173393937,
+      "net_tx_bytes": 190299151
+    },
+    {
+      "timestamp": "2026-03-17T11:33:28.762360+00:00",
+      "cpu_percent": 27.69,
+      "memory_mb": 19.8,
+      "memory_percent": 1.93,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 174711933,
+      "net_tx_bytes": 191745321
+    },
+    {
+      "timestamp": "2026-03-17T11:33:30.771778+00:00",
+      "cpu_percent": 32.48,
+      "memory_mb": 20.75,
+      "memory_percent": 2.03,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 176109257,
+      "net_tx_bytes": 193274923
+    },
+    {
+      "timestamp": "2026-03-17T11:33:32.781228+00:00",
+      "cpu_percent": 30.19,
+      "memory_mb": 21.12,
+      "memory_percent": 2.06,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 177338747,
+      "net_tx_bytes": 194622645
+    },
+    {
+      "timestamp": "2026-03-17T11:33:34.792168+00:00",
+      "cpu_percent": 35.1,
+      "memory_mb": 22.21,
+      "memory_percent": 2.17,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 178656571,
+      "net_tx_bytes": 196066917
+    },
+    {
+      "timestamp": "2026-03-17T11:33:36.802317+00:00",
+      "cpu_percent": 32.3,
+      "memory_mb": 21.18,
+      "memory_percent": 2.07,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 179885363,
+      "net_tx_bytes": 197414989
+    },
+    {
+      "timestamp": "2026-03-17T11:33:38.812781+00:00",
+      "cpu_percent": 35.36,
+      "memory_mb": 20.7,
+      "memory_percent": 2.02,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 181116273,
+      "net_tx_bytes": 198768013
+    },
+    {
+      "timestamp": "2026-03-17T11:33:40.826621+00:00",
+      "cpu_percent": 30.91,
+      "memory_mb": 21.26,
+      "memory_percent": 2.08,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 182347447,
+      "net_tx_bytes": 200119285
+    },
+    {
+      "timestamp": "2026-03-17T11:33:42.846933+00:00",
+      "cpu_percent": 29.87,
+      "memory_mb": 21.37,
+      "memory_percent": 2.09,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 183480917,
+      "net_tx_bytes": 201365834
+    },
+    {
+      "timestamp": "2026-03-17T11:33:44.863971+00:00",
+      "cpu_percent": 27.58,
+      "memory_mb": 20.76,
+      "memory_percent": 2.03,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 184364035,
+      "net_tx_bytes": 202334775
+    },
+    {
+      "timestamp": "2026-03-17T11:33:46.876517+00:00",
+      "cpu_percent": 18.85,
+      "memory_mb": 20.86,
+      "memory_percent": 2.04,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 184985069,
+      "net_tx_bytes": 203018552
+    },
+    {
+      "timestamp": "2026-03-17T11:33:48.893018+00:00",
+      "cpu_percent": 12.86,
+      "memory_mb": 20.55,
+      "memory_percent": 2.01,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 185360465,
+      "net_tx_bytes": 203430261
+    },
+    {
+      "timestamp": "2026-03-17T11:33:50.910181+00:00",
+      "cpu_percent": 4.03,
+      "memory_mb": 20.52,
+      "memory_percent": 2.0,
+      "memory_limit_mb": 1024.0,
+      "net_rx_bytes": 185490749,
+      "net_tx_bytes": 203572476
+    }
+  ],
+  "summary": {
+    "cpu": {
+      "avg": 34.14,
+      "max": 42.44,
+      "min": 0.0
+    },
+    "memory_mb": {
+      "avg": 20.66,
+      "max": 22.21,
+      "min": 11.73
+    }
+  }
+}

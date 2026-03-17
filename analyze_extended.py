@@ -10,7 +10,7 @@ rounds = [
     'benchmark/results/20260210_214524'
 ]
 
-servers = ['python', 'go', 'nodejs', 'java']
+servers = ['python', 'go', 'nodejs', 'java', 'kotlin']
 
 print(f"{'Server':<10} | {'Init (ms)':<10} | {'Net (MB/s)':<10} | {'Max Lat':<10} | {'Comp (ms)':<10} | {'I/O (ms)':<10}")
 print('-' * 80)
