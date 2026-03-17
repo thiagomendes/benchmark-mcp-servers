@@ -80,6 +80,27 @@ services:
     networks:
       - mcp-network
 
+  kotlin-server:
+    build: ./kotlin-server
+    container_name: mcp-kotlin-server
+    ports:
+      - "9080:9080"
+    environment:
+      - SERVER_TYPE=kotlin
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 1G
+    healthcheck:
+      test: [ "CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:9080/mcp" ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - mcp-network
+
   # Mock API para testes de I/O
   mock-api:
     image: mockserver/mockserver:latest
